@@ -32,7 +32,7 @@
     "aws-sdk": "^2.1692.0",
     "axios": "^1.12.2",
     "dotenv": "^17.2.3",
-    "express": "^5.1.0",
+    "express": "^5.2.0",
     "http-errors": "^2.0.0",
     "http-status-codes": "^2.3.0",
     "private-api-sdk-node": "github:companieshouse/private-api-sdk-node#1.0.92"
